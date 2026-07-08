@@ -21,8 +21,8 @@ The course runs **4 sessions per week** (Monday–Thursday), each **90 minutes**
 
 ## What Makes This Course Different
 
-- **Every concept is connected to CS and AI applications** — no "learn it because it's on the exam"
-- **⚽ FIFA World Cup analytics** woven throughout as applied examples
+- **Every concept is connected to CS, Data Science and AI applications**
+- **⚽ FIFA World Cup and Football analytics** used throughout as applied examples
 - **Three formats per session**: lecture notes, hands-on Python lab, and interactive visualization
 - **Practice problems with full solutions** at every session
 - **Weekly review quizzes** to consolidate understanding
