@@ -1,0 +1,90 @@
+site_name: "Mathematics Bootcamp — CS & AI Foundations"
+site_description: "A 6-week intensive course covering linear algebra, multivariable calculus, and their applications to machine learning, optimization, and AI."
+site_url: "https://BeddiAhmed.github.io/math-bootcamp/"
+repo_url: "https://github.com/BeddiAhmed/math-bootcamp"
+repo_name: "math-bootcamp"
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+    logo: material/school
+
+extra_css:
+  - assets/custom.css
+
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/BeddiAhmed
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Course Schedule: schedule.md
+  - "Week 1 — Vectors & Geometry":
+    - "Session 1: Vectors & Geometry": week1/session01.md
+    - "Session 2: Dot Product & Similarity": week1/session02.md
+    - "Session 3: Cross Product, Lines & Planes": week1/session03.md
+    - "Session 4: Norms & NumPy": week1/session04.md
+  - "Week 2 — Vector Spaces & Matrices":
+    - "Session 5: Linear Combinations & Span": week2/session05.md
+    - "Session 6: Basis & Change of Basis": week2/session06.md
+    - "Session 7: Matrix Fundamentals": week2/session07.md
+    - "Session 8: Gaussian Elimination": week2/session08.md
+  - "Week 3 — Transformations & Applications":
+    - "Session 9: Row/Column Space & Rank": week3/session09.md
+    - "Session 10: Linear Transformations": week3/session10.md
+    - "Session 11: Determinants & Invertibility": week3/session11.md
+    - "Session 12: Least Squares & Regression": week3/session12.md
+  - Resources:
+    - "Notebooks (Colab)": resources/notebooks.md
+    - "Interactive Tools": resources/tools.md
+    - "Recommended Videos": resources/videos.md

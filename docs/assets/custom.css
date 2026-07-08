@@ -1,0 +1,78 @@
+/* Session header styling */
+h1 {
+  border-bottom: 2px solid var(--md-primary-fg-color);
+  padding-bottom: 0.5rem;
+}
+
+/* Better table styling */
+.md-typeset table:not([class]) {
+  font-size: 0.82rem;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  font-weight: 600;
+}
+
+/* Checkmark list items in learning objectives */
+.md-typeset li:has(> p:first-child) {
+  list-style: none;
+}
+
+/* Session metadata table */
+.session-meta {
+  background: var(--md-code-bg-color);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Interactive tool embed */
+.tool-embed {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 1rem 0;
+}
+
+.tool-embed iframe {
+  width: 100%;
+  height: 600px;
+  border: none;
+}
+
+/* FIFA highlight box */
+.fifa-box {
+  background: linear-gradient(135deg, #1a472a22, #0a2a1a22);
+  border-left: 4px solid #00e676;
+  padding: 1rem;
+  border-radius: 0 8px 8px 0;
+  margin: 1rem 0;
+}
+
+/* Practice problem styling */
+details.practice {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  margin: 0.5rem 0;
+}
+
+/* Notebook link buttons */
+.notebook-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--md-primary-fg-color);
+  color: white !important;
+  border-radius: 6px;
+  text-decoration: none !important;
+  font-weight: 500;
+  margin: 0.25rem;
+}
+
+.notebook-btn:hover {
+  opacity: 0.85;
+}
