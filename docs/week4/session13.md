@@ -1,3 +1,3 @@
 # Session 13: Eigenvalues & Eigenvectors
 
-*Coming soon â€” Week 4*
+*Coming soon — Week 4*

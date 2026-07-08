@@ -1,3 +1,3 @@
 # Session 15: Functions of Several Variables
 
-*Coming soon â€” Week 4*
+*Coming soon — Week 4*

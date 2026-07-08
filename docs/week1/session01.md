@@ -1,3 +1,3 @@
 # Session 1: Vectors & Geometry
 
-*Coming soon â€” Week 1*
+*Coming soon — Week 1*

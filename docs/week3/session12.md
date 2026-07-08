@@ -1,3 +1,3 @@
 # Session 12: Least Squares & Linear Regression
 
-*Coming soon â€” Week 3*
+*Coming soon — Week 3*

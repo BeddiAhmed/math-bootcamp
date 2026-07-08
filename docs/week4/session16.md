@@ -1,3 +1,3 @@
 # Session 16: Partial Derivatives
 
-*Coming soon â€” Week 4*
+*Coming soon — Week 4*

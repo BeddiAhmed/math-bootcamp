@@ -1,3 +1,3 @@
 # Session 22: Gradient Descent
 
-*Coming soon â€” Week 6*
+*Coming soon — Week 6*

@@ -2,7 +2,7 @@
 
 A 6-week intensive course covering linear algebra, multivariable calculus, and their applications to machine learning, optimization, computer graphics, and AI.
 
-**Live site:** [https://YOUR_USERNAME.github.io/math-bootcamp/](https://YOUR_USERNAME.github.io/math-bootcamp/)
+**Live site:** [https://BeddiAhmed.github.io/math-bootcamp/](https://BeddiAhmed.github.io/math-bootcamp/)
 
 ---
 
@@ -12,7 +12,7 @@ A 6-week intensive course covering linear algebra, multivariable calculus, and t
 
 ```bash
 # Create a new repo on GitHub called "math-bootcamp", then:
-git clone https://github.com/YOUR_USERNAME/math-bootcamp.git
+git clone https://github.com/BeddiAhmed/math-bootcamp.git
 cd math-bootcamp
 ```
 

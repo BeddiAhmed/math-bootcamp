@@ -1,3 +1,3 @@
 # Session 24: Capstone & Review
 
-*Coming soon â€” Week 6*
+*Coming soon — Week 6*
