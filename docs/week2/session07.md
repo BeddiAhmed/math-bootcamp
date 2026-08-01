@@ -1,3 +1,3 @@
 # Session 7: Matrix Fundamentals & Multiplication
 
-*Coming soon — Week 2*
+*Coming soon â€” Week 2*

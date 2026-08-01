@@ -1,3 +1,3 @@
 # Session 23: Neural Networks
 
-*Coming soon — Week 6*
+*Coming soon â€” Week 6*

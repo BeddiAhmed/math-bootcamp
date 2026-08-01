@@ -1,3 +1,3 @@
 # Session 3: Cross Product, Lines & Planes
 
-*Coming soon — Week 1*
+*Coming soon â€” Week 1*

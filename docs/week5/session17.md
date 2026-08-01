@@ -1,3 +1,3 @@
 # Session 17: Chain Rule & Backpropagation
 
-*Coming soon — Week 5*
+*Coming soon â€” Week 5*

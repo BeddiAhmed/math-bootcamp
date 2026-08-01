@@ -1,3 +1,3 @@
 # Session 21: Lagrange Multipliers
 
-*Coming soon — Week 6*
+*Coming soon â€” Week 6*
